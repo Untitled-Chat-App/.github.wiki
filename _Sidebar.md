@@ -2,7 +2,12 @@
 
 * [Home](https://github.com/Untitled-Chat-App/.github/wiki)
 
-**How it works**  
-(it says i need to explain so here)
-* [Backend](https://github.com/Untitled-Chat-App/.github/wiki/Backend)
-* [Frontend](https://github.com/Untitled-Chat-App/.github/wiki/Frontend)
+**How it will work**  
+Planning the app:
+* [Backend Plan](https://github.com/Untitled-Chat-App/.github/wiki/backend-plan)
+* [Frontend Plan](https://github.com/Untitled-Chat-App/.github/wiki/frontend-plan)
+
+
+**How it actualy works**  
+* Backend
+* Frontend
