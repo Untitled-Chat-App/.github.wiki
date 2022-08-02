@@ -5,9 +5,11 @@
 **How it will work**  
 Planning the app:
 * [Backend Plan](https://github.com/Untitled-Chat-App/.github/wiki/backend-plan)
-* [Frontend Plan](https://github.com/Untitled-Chat-App/.github/wiki/frontend-plan)
 
 
-**How it actualy works**  
+**How it actually works**  
 * Backend
 * Frontend
+
+**How to use it:**
+* [API Docs](https://chatapi.fusionsid.xyz/documentation)
